@@ -16,7 +16,6 @@
 
 ## Private work
 
-The code stays in private repositories. HERU links to the public site.
 
 | | |
 |---|---|
