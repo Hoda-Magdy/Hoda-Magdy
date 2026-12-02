@@ -19,10 +19,10 @@
 
 ## Private work
 
-Named here without links, so the code stays in the private repositories.
+The code stays in private repositories. HERU links to the public site.
 
 | | |
 |---|---|
 | **AGEMA-OPINI** | First-order OPINI masking and Verilog emission for the Ascon and PRESENT S-boxes. |
 | **EV-Cozmo** | App for finding EV charging stations and related services. |
-| **HERU** | Work with Xanadu Ventures. The repository does not describe the product. |
+| **[HERU](https://heru.gg)** | Tournament management platform for MENA esports, connecting gamers, organizers, and sponsors. |
