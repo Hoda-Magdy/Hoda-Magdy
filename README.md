@@ -1,26 +1,9 @@
-<h1 align="center">Hoda Hussein</h1>
-
 <p align="center">
-  <code>computer engineering</code>
-  &nbsp;·&nbsp;
-  <code>AUC</code>
-  &nbsp;·&nbsp;
-  <code>Cairo</code>
+  <img src="banner.png" alt="Hoda Hussein. Computer engineering at AUC, Cairo. EEG, hardware, embedded systems, and distributed systems." width="100%">
 </p>
 
 <p align="center">
-  Machine learning, signal processing, embedded systems, and hardware.<br>
-  Minors in behavioral neuroscience and mathematics.
-</p>
-
-<p align="center">
-  <code>EEG</code>
-  &nbsp;
-  <code>hardware</code>
-  &nbsp;
-  <code>embedded</code>
-  &nbsp;
-  <code>distributed systems</code>
+  Machine learning and signal processing, with minors in behavioral neuroscience and mathematics.
 </p>
 
 ## Selected work
