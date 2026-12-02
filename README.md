@@ -21,5 +21,5 @@ The code stays in private repositories. HERU links to the public site.
 | | |
 |---|---|
 | **AGEMA-OPINI** | First-order OPINI masking and Verilog emission for the Ascon and PRESENT S-boxes. |
-| **EV-Cozmo** | App for finding EV charging stations and related services. |
+| **[EV-Cozmo](https://evcozmo.com/)** | App for finding EV charging stations and related services. |
 | **[HERU](https://heru.gg)** | Tournament management platform for MENA esports, connecting gamers, organizers, and sponsors. |
